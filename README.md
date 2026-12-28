@@ -1,1 +1,0 @@
-# AI_Human_delegation_In_Multy-tier-supplychain
