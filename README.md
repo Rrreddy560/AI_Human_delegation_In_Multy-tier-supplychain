@@ -1,6 +1,6 @@
-# Where should humans stay in the loop?
+# Tier-level allocation of ordering authority between AI agents and human planners: a simulation study of a four-echelon supply chain
 
-Code, data and results for the paper "Where should humans stay in the loop? Allocating decision rights between AI agents and planners across a multi-tier supply chain". All code, data and results are in the `repo` folder. Run every command from inside it (`cd repo`).
+Code, data and results for the paper "Tier-level allocation of ordering authority between AI agents and human planners: a simulation study of a four-echelon supply chain". All code, data and results are in the `repo` folder. Run every command from inside it (`cd repo`).
 
 ## Folders
 
